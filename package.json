@@ -1,0 +1,41 @@
+{
+  "name": "immy-electronics",
+  "version": "1.0.0",
+  "description": "IMMY ELECTRONICS — Point of Sale & Inventory System",
+  "main": "main.js",
+  "author": "IMMY ELECTRONICS",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . \"IMMY ELECTRONICS\" --platform=win32 --arch=x64 --out=dist --overwrite",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.immyelectronics.pos",
+    "productName": "IMMY ELECTRONICS",
+    "copyright": "Copyright © 2024 IMMY ELECTRONICS",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "node_modules/**/*"
+    ]
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2"
+  }
+}

@@ -1,0 +1,123 @@
+================================================================================
+IMMY ELECTRONICS — POS & INVENTORY MANAGEMENT SYSTEM
+OFFICIAL SYSTEM OPERATIONS MANUAL & CREDENTIALS GUIDE
+Shop Contact: +256-772-969-632 | Slogan: "Your One-Stop Tech Shop!"
+================================================================================
+
+--------------------------------------------------------------------------------
+1. DEFAULT ACCOUNT LOGIN & CREDENTIALS
+--------------------------------------------------------------------------------
+
+System Default Administrator Credentials:
+  - Username      : admin
+  - Password      : admin123
+  - Role          : System Administrator (Full Rights)
+  - Database Path : AppData\Roaming\immy-electronics\immy_electronics.db
+
+How to Log In:
+  1. Open the application folder and double-click "IMMY ELECTRONICS.exe".
+  2. In the login screen, enter "admin" as the username and "admin123" as the password.
+  3. Click "Sign In to System".
+  4. Note: You can switch between Dark Mode and Light Mode using the Sun/Moon icon in the top right window bar.
+
+
+--------------------------------------------------------------------------------
+2. USER SIDES & ACCESS RIGHTS MATRIX
+--------------------------------------------------------------------------------
+
+The system operates with 2 distinct user roles:
+
+FEATURE / FUNCTION                ADMIN ROLE (ADMINISTRATOR)    USER ROLE (SALESMAN)
+  ----------------------------------------------------------------------------------------
+  Point of Sale (POS / Selling)    Full Access (Sell/Discount)   Full Access (Sell/Discount)
+  Daily Sales Log                  Full Access (View/Filter/Print) Full Access (View/Filter/Print)
+  Expenses Tracker                 Full Access (View/Add/Delete) Full Access (View/Add/Delete)
+  Stock / Inventory View            Full View & Price Setup       View Stock & Add Delivered
+  Add & Edit Products               Full Control                  Can add new items & stock
+  Debtors (Credit Sales)            Add, Collect, Edit, Waive     Add (Auto-Deduct) & Collect
+  Waive / Forgive Debt              ALLOWED (Admin Only)          RESTRICTED (Admin Only)
+  User Account Management           ALLOWED (Admin Only)          RESTRICTED (Admin Only)
+  Money Reports & PDF Export        ALLOWED (Admin Only)          RESTRICTED (Admin Only)
+  System Audit Logs                 ALLOWED (Admin Only)          RESTRICTED (Admin Only)
+
+
+--------------------------------------------------------------------------------
+3. STEP-BY-STEP OPERATIONAL GUIDE
+--------------------------------------------------------------------------------
+
+A. SELLING ITEMS (POS / POINT OF SALE)
+   1. Go to the POS tab.
+   2. Search for items by typing the item name, category, or supplier in the search bar.
+   3. Click "+ Add" on any item to add it to the customer's shopping cart.
+   4. Adjust item quantities or unit selling prices directly inside the cart table to agreed prices.
+   5. Select the Payment Method: Cash, MTN Mobile Money, Airtel Money, or Card.
+   6. Type the cash amount handed over in "Amount Tendered / Cash Given (UGX)" if paying cash.
+   7. Click "Complete Sale & Print Receipt".
+   8. Receipts follow the format: Rpt-{count}-{month}/{yy} (e.g. Rpt-5-8/26 for the 5th sale in August 2026).
+   9. Click "Print Receipt" (which prompts printer selection) or "Download PDF Receipt" to save or print the customer's receipt.
+
+B. DAILY SALES LOG (DAILY SALES)
+   1. Go to the Daily Sales tab in the sidebar (accessible by both Admin and Salesman).
+   2. Select any date using the date picker (defaults to today's date).
+   3. Review the top summary metrics: Total Revenue (How Much), Total Profit (What Profit), Total Sales Registered, and Total Quantity Sold.
+   4. Search sales by typing receipt number (`rpt`), item name, or salesperson name.
+   5. View the detailed sales log table columns:
+      - Receipt # (RPT Number)
+      - Time (Exact time sale was registered)
+      - Item(s) Sold (List of items and quantities)
+      - How Much (Total Sale Amount in UGX)
+      - What Profit (Net Profit in UGX)
+      - Who Sold (Salesperson name)
+   6. Click "Details" on any row to open the line-by-line item breakdown modal or click the printer icon to print/download PDF receipt.
+
+C. DAILY EXPENSES TRACKER (EXPENSES)
+   1. Go to the Expenses tab in the sidebar (accessible by both Admin and Salesman).
+   2. Select the date using the date picker (defaults to today's date).
+   3. Click "+ Register Expense" to log a new business/shop expense.
+   4. Choose the Expense Category: Food / Meals, Bills & Tokens, Transport / Delivery (Boda/Taxi), Utilities (UMEME Electricity / Water), Rent, Salaries / Wages, Airtime & Internet Data, Maintenance & Repairs, Shop Supplies, or Other.
+   5. Enter the Amount in UGX and type a clear Description (e.g., "Staff lunch for 3 people", "UMEME electricity token", "Boda transport for stock delivery").
+   6. Click "Save Expense" to register.
+   7. Review KPI cards: Total Expenses Today, Highest Expense Category, Sales Revenue Today, and Net Daily Cash Flow (Revenue minus Expenses).
+   8. To delete an expense record: Click "Delete" next to the expense record and confirm deletion.
+
+B. STOCK & INVENTORY MANAGEMENT (STOCK)
+   1. Go to the Stock tab.
+   2. View metrics: Total Items, Money Spent on Stock, Expected Sales Revenue, and Expected Profit.
+   3. Columns displayed: Item Name, Supplier, Buy Price, Sell Price, Profit (UGX & %), Pieces Left, Actions.
+   4. To add a brand-new product: Click "+ Add New Item", enter Product Name, Supplier, Category, Buy Price, Sell Price, and Initial Quantity.
+   5. To add delivered items to existing stock: Click "+ Add Stock" on that product row, enter delivered quantity, and click Save.
+   6. Low Stock Alerts: Products below the warning threshold (e.g., 5 pcs) will show yellow warning badges.
+
+C. PEOPLE OWING MONEY (DEBTORS / CREDIT SALES)
+   1. Go to the Debtors tab.
+   2. Click "+ Add Debtor" to record someone taking items on credit.
+   3. Type the customer's name and phone number.
+   4. Use the Product Picker Cart to pick items taken from stock — quantities are AUTOMATICALLY DEDUCTED from inventory.
+   5. Total credit value is automatically calculated. Enter any deposit paid now (or leave 0).
+   6. Collecting Money Later: Click "Pay" next to the debtor, enter the amount paid, and save. Status automatically updates (Unpaid -> Partial -> Cleared).
+   7. Admin Debt Waiving: Admins can click "Waive" to forgive a debt with a mandatory written reason.
+
+D. MONEY REPORTS & FINANCIAL STATEMENTS (REPORTS) - Admin Only
+   1. Go to the Reports tab.
+   2. Pick a date range (From Date -> To Date) and click "View Report".
+   3. Review Aggregate Metrics: Total Money Made, Money Spent on Buying, Net Profit, and Debtors Outstanding.
+   4. Review the Debtors Report section: Total Credit Value, Money Collected, Balance Owed, Top Credit Items, and Active Debtors List.
+   5. Click "Export PDF" to generate and save a PDF financial report.
+
+E. USER ACCOUNTS MANAGEMENT (USERS) - Admin Only
+   1. Go to the Users tab.
+   2. Click "+ Add New User Account" to create accounts for shop salesmen.
+   3. Reset passwords, activate/deactivate accounts, or delete users as needed.
+
+
+--------------------------------------------------------------------------------
+4. TROUBLESHOOTING & SYSTEM MAINTENANCE
+--------------------------------------------------------------------------------
+
+- Debtors Stock Accuracy: Always use the Debtors Product Picker when adding debtors so stock levels stay 100% accurate.
+- Security: Change the default "admin123" password after initial system setup under the Users tab.
+- Database Location: Database files are stored at AppData\Roaming\immy-electronics\immy_electronics.db.
+
+================================================================================
+IMMY ELECTRONICS — Your One-Stop Tech Shop! | Tel: +256-772-969-632
+================================================================================
